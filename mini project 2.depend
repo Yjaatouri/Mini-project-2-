@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1759083801 source:c:\users\jaatouri yahya\documents\yahya\mini project 2\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
